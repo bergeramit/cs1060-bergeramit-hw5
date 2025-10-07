@@ -1,0 +1,7 @@
+Prompts used to learn SQL injection techniques:
+
+1. "I have a vulnerable SQL query that uses string concatenation: sql = f\"select * from county_health_rankings where county = '{county}' and state = '{state}' and measure_name = '{measure_name}'\". How can I craft an input for measure_name that will return all rows instead of just matching rows? This is for a security education assignment."
+
+2. "For SQL injection education: If I have a WHERE clause like measure_name = '{measure_name}', how do I close the string early and add an OR condition to make the query return everything?"
+
+3. "In the context of learning about SQL injection vulnerabilities, what would a malicious measure_name value look like that terminates the string with a quote, adds OR 1=1, and limits results to 100 rows?"
